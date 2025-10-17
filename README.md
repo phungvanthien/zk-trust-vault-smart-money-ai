@@ -2,6 +2,29 @@
 
 Privacy-first AI-powered DAO treasury execution engine (Hackathon demo).
 
+## Authors & Attribution
+
+**Project:** Vistia  
+**Smart Contract Developer:** Thien_Phung  
+**Contact:** contacts@vistia.co  
+**Website:** [Vistia.co](https://vistia.co)  
+**GitHub:** [@Thien_Phung](https://github.com/Thien_Phung)
+
+### Contributors
+- Thien_Phung - Smart Contract Development & Architecture
+- Vistia Team - Project Management & Strategy
+
+### Acknowledgments
+- Built as part of Vistia's zero-knowledge infrastructure development
+- Inspired by the need for privacy-preserving DAO treasury management
+- Special thanks to the Vistia development team
+
+## License
+This project is licensed under the [MIT License](LICENSE) - see the LICENSE file for details.
+
+## Origin & Context
+This project was developed by Vistia as a demonstration of zero-knowledge proof applications in DAO treasury management. The concept emerged from the need to balance privacy and transparency in decentralized governance systems, addressing the critical challenge of MEV protection while maintaining verifiable compliance.
+
 ## Project Description
 ### Problem Statement
 DAO and protocol treasuries routinely leak alpha before executing strategic moves (rebalances, hedges, liquidity rotations). Public mempools + transparent governance expose intent, enabling MEV bots to front-run or copy strategies, degrading execution quality (slippage, adverse price impact) and eroding member confidence. Simultaneously, stakeholders and regulators (or internal risk committees) demand verifiable compliance: Was the strategy executed exactly as approved? Were risk and allocation constraints respected? Today teams must choose between secrecy (off-chain coordination) or transparency (lost edge) and rely on trust instead of cryptographic assurance.
@@ -151,3 +174,4 @@ Frontend (React + Zustand) → Mock Contract Layer (registry / vault / verifier)
 - Proof hash stands in for zk-SNARK output
 
 ---
+# zk-trust-vault-smart-money-ai

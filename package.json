@@ -3,6 +3,41 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "description": "Privacy-first AI-powered DAO treasury execution engine with zero-knowledge proof integration",
+  "author": {
+    "name": "Thien_Phung",
+    "email": "contacts@vistia.co",
+    "url": "https://vistia.co"
+  },
+  "contributors": [
+    {
+      "name": "Thien_Phung",
+      "email": "contacts@vistia.co"
+    },
+    {
+      "name": "Vistia Team", 
+      "email": "contacts@vistia.co"
+    }
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thien_Phung/ZK-trustvault.git"
+  },
+  "homepage": "https://vistia.co",
+  "bugs": {
+    "url": "https://github.com/Thien_Phung/ZK-trustvault/issues"
+  },
+  "keywords": [
+    "zero-knowledge",
+    "dao",
+    "treasury",
+    "defi",
+    "privacy",
+    "governance",
+    "blockchain",
+    "ethereum"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
